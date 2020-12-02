@@ -1,2 +1,2 @@
-* Contributing
-  * [Setup for local development](https://github.com/zionbuilder/zionbuilder/wiki/Recommended-setup-for-development)
+* [How to contribute](https://github.com/zionbuilder/zionbuilder/wiki/Recommended-setup-for-development)
+  * [Recommended development setup](https://github.com/zionbuilder/zionbuilder/wiki/Recommended-setup-for-development)
